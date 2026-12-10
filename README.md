@@ -21,10 +21,10 @@ The **PolarNS dataset** consists of 244 scenes, providing noise-reduced ground t
 ## Structure of dataset
 The dataset is organized as follows:
 * ```/histograms```: The output files of noise analysis 
-* ```/object```: The images statistics from objects in the darkroom
+* ```/object```: The image statistics from objects in the darkroom
   * ```/capture_info.txt```: The camera settings when the images are captured
   * ```/img_stat.mat```: The mean and standard deviation of the scene. The pixel values of raw images are in [0, 4095] range. 
-* ```/scene```: The images statistics from scenes indoor and outdoor.
+* ```/scene```: The image statistics from scenes indoor and outdoor.
   * ```/capture_info.txt```
   * ```/img_stat.mat```
  
@@ -54,7 +54,7 @@ Each model requires a specific environment due to differences in their original 
 |p-MFIR|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
 
 ### Installation
-1. **Dependencies**: Install additional packages using the provided files for each models.
+1. **Dependencies**: Install additional packages using the provided files for each model.
    * **Pip**: `pip install -r requirements.txt`
    * **Conda**: `conda env create -f environment.yaml`
    * **Shell script (p-MFIR)**: `./install.sh`
@@ -94,7 +94,7 @@ $ python test.py
 $ ./compute_metric.sh # for synthetic dataset using general metric (PSNR, SSIM, LPIPS).
 $ ./align_metric.sh # for real dataset using Aligned metric
 ```
-Or you can execute directly for your custom pathes.
+Or you can execute directly for your custom paths.
 ```
 $ CUDA_VISIBLE_DEVICES=0 python compute_metric.py --gt {path for test set of synthetic dataset} --render {path for rendered image} # for synthetic dataset using general metric (PSNR, SSIM, LPIPS).
 $ CUDA_VISIBLE_DEVICES=0 python align_metric.py --gt {path for test set of real dataset} --render {path for rendered image} # for real dataset using Aligned metric

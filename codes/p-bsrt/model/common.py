@@ -162,7 +162,7 @@ def lanczos_shift(img, shift, p=5, a=3):
     Shifts an image by convolving it with a Lanczos kernel.
     Lanczos interpolation is an approximation to ideal sinc interpolation,
     by windowing a sinc kernel with another sinc function extending up to a
-    few nunber of its lobes (typically a=3).
+    few number of its lobes (typically a=3).
 
     Args:
         img : tensor (batch_size, channels, height, width), the images to be shifted

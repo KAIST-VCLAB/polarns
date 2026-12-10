@@ -522,7 +522,7 @@ class LeFF(nn.Module):
 
         x = self.dwconv(x)
 
-        # flaten
+        # flatten
         x = rearrange(x, ' b c h w -> b (h w) c', h = hh, w = hh)
 
         x = self.linear2(x)
@@ -768,7 +768,7 @@ class NewFusion(nn.Module):
         super(NewFusion, self).__init__()
 
         '''
-        # Compuate the attention map, highlight distinctions while keep similarities
+        # Compute the attention map, highlight distinctions while keep similarities
         
         Input: Aligned frames, [B, T, C, H, W]
         Output: Fused frame, [B, C, H, W]

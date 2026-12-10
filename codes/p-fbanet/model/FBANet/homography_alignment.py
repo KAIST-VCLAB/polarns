@@ -79,7 +79,7 @@ def process_one_frame(i, im1, LR_patch_path, LR_list, LR_number1, LR_number2, sa
 
     except:
         cv2.imwrite('{}/{}_MFSR_Sony_{:04d}_x1_{:02d}.png'.format(save_LR_path, LR_number1, LR_number2, i), im2)
-        print("An error occured when ECC not converge")
+        print("An error occurred when ECC not converge")
 
 def process_one_image(LR_list):
     global LR_patch_path
