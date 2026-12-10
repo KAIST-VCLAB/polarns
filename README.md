@@ -48,7 +48,7 @@ Each model requires a specific environment due to differences in their original 
 |Model|CUDA|Python|Pytorch|Recommended docker image|
 |------|---|---|---|---|
 |p-BSRT|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
-|p-BurstM|12.1|3.10.14|2.3.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
+|p-BurstM|12.1|3.10.14|2.3.0|```pytorch/pytorch:2.3.0-cuda12.1-cudnn8-devel```|
 |p-Burstormer|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
 |p-FBAnet|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
 |p-MFIR|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
@@ -102,10 +102,10 @@ $ CUDA_VISIBLE_DEVICES=0 python align_metric.py --gt {path for test set of real 
 ## Training
 ```
 $ cp local_{model name}_{syn or real}.py local.py
-$ python train.sh -g 0 1 2 3 -p 16010 # python train.sh -g {list of indices for multiple GPUs} -p {port number for DDP} 
-$ python train_real.sh -g 0 1 2 3 -p 16010
+$ python train.py -g 0 1 2 3 -p 16010 # python train.py -g {list of indices for multiple GPUs} -p {port number for DDP}
+$ python train_real.py -g 0 1 2 3 -p 16010
 ```
-```train.sh``` and ```train.py``` are training codes for synthetic dataset, and ```train_real.sh``` and ```train_real.py``` are finetuning codes for real dataset using aligned metric. You can modify the configuration in `local.py` to customize the settings.
+```train.py``` is the training code for the synthetic dataset, and ```train_real.py``` is the fine-tuning code for the real dataset using the aligned metric. You can modify the configuration in `local.py` to customize the settings.
 # Citation
 ```
 @InProceedings{Hwang_2025_ICCV,

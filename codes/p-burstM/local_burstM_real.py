@@ -19,7 +19,7 @@ class Config:
         self.is_fine_tuning = True
         self.path_base_model = '../../checkpoints/pburstm_model_syn.pth'
 
-        self.burstm = True
+        self.burstM = True
 
         self.loss = 'l1'
         

@@ -1,5 +1,5 @@
 %% Supplemental material Figure 1 Stokes vector noise model
-path_histogram = '..\..\PolarNS\histograms\object_stokes_direct';
+path_histogram = '../../PolarNS/histograms/object_stokes_direct';
 
 angles = -1:0.01:1;
 angles = angles.*pi;

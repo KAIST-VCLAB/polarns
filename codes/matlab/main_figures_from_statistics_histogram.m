@@ -1,6 +1,6 @@
 %% Table 2, Figure 6 noise analysis 
-path_histogram = '..\..\PolarNS\histograms\histogram_statistics_merged.mat';
-path_s0psnr = '..\..\PolarNS\histograms\s0psnr_merged.mat';
+path_histogram = '../../PolarNS/histograms/histogram_statistics_merged.mat';
+path_s0psnr = '../../PolarNS/histograms/s0psnr_merged.mat';
 
 angles = -1:0.01:1;
 angles = angles.*pi;

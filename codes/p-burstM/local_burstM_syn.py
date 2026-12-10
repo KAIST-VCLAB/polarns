@@ -7,10 +7,10 @@ class Config:
         self.path_image_real_val = "../../PolarBurstSR/val"
 
         self.path_model = '../../checkpoints'
-        self.path_model_selected = f'{self.path_model}/pburstormer_model_syn.pth'
+        self.path_model_selected = f'{self.path_model}/pburstm_model_syn.pth'
         self.path_image_original = "../../rsp_dataset/train_val/gt/val"
         self.path_image_gt = "../../test_48x48_down2_v2"
-        self.path_image_output = "../../syn_pburstormer"
+        self.path_image_output = "../../syn_pburstm"
         
         self.image_type = 'polar'
         
@@ -19,7 +19,7 @@ class Config:
         self.is_fine_tuning = False
         self.path_base_model = None
 
-        self.burstormer = True
+        self.burstM = True
 
         self.loss = 'l1'
         

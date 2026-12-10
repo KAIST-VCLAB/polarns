@@ -1,5 +1,5 @@
 path = 'path for raw images';
-path_output = '..\..\PolarNS\histogram\object_s0psnr.mat';
+path_output = '../../PolarNS/histograms/object_s0psnr.mat';
 
 dir_imgs = dir(path);
 angles = -1:0.01:1;
