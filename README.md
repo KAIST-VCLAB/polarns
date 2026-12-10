@@ -48,7 +48,7 @@ Each model requires a specific environment due to differences in their original 
 |Model|CUDA|Python|Pytorch|Recommended docker image|
 |------|---|---|---|---|
 |p-BSRT|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
-|p-BurstM|12.1|3.10.14|2.3.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
+|p-BurstM|12.1|3.10.14|2.3.0|```pytorch/pytorch:2.3.0-cuda12.1-cudnn8-devel```|
 |p-Burstormer|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
 |p-FBAnet|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
 |p-MFIR|11.3|3.8.12|1.11.0|```pytorch/pytorch:1.11.0-cuda11.3-cudnn8-devel```|
