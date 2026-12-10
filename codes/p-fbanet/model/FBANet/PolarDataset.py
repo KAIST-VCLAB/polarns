@@ -121,7 +121,7 @@ def align_images(burst, burst_size=14):
                     
                 burst[burst_idx, 3*polar_ch:3*(polar_ch+1)] = torch.tensor(im2_aligned.astype(np.float32)).permute(2, 0, 1)
             except:
-                print("An error occured when ECC not converge")
+                print("An error occurred when ECC not converge")
     return burst
                 
 class PolarImageDataset(torch.utils.data.Dataset):

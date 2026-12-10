@@ -126,7 +126,7 @@ criterion2 = GWLoss(rgb_range=1.).cuda()
 print('===> Loading datasets')
 img_options_train = {'patch_size': opt.train_ps}
 
-######### Load datset ###########
+######### Load dataset ###########
 train_dataset = ManualDatasets(root=opt.dataroot, crop_sz=opt.train_ps, burst_size=14, split='train')
 val_dataset = ManualDatasets_validation(root=opt.dataroot, crop_sz=opt.train_ps, burst_size=14, split='val')
 
