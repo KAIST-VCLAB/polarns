@@ -102,10 +102,10 @@ $ CUDA_VISIBLE_DEVICES=0 python align_metric.py --gt {path for test set of real 
 ## Training
 ```
 $ cp local_{model name}_{syn or real}.py local.py
-$ python train.sh -g 0 1 2 3 -p 16010 # python train.sh -g {list of indices for multiple GPUs} -p {port number for DDP} 
-$ python train_real.sh -g 0 1 2 3 -p 16010
+$ python train.py -g 0 1 2 3 -p 16010 # python train.py -g {list of indices for multiple GPUs} -p {port number for DDP}
+$ python train_real.py -g 0 1 2 3 -p 16010
 ```
-```train.sh``` and ```train.py``` are training codes for synthetic dataset, and ```train_real.sh``` and ```train_real.py``` are finetuning codes for real dataset using aligned metric. You can modify the configuration in `local.py` to customize the settings.
+```train.py``` is the training code for the synthetic dataset, and ```train_real.py``` is the fine-tuning code for the real dataset using the aligned metric. You can modify the configuration in `local.py` to customize the settings.
 # Citation
 ```
 @InProceedings{Hwang_2025_ICCV,
