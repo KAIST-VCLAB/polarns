@@ -1,6 +1,6 @@
 path = 'path for raw images';
 
-path_histogram = '..\..\PolarNS\histograms\object';
+path_histogram = '../../PolarNS/histograms/object';
 
 dir_imgs = dir(path);
 angles = -1:0.01:1;

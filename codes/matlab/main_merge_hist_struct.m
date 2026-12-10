@@ -1,6 +1,6 @@
-path_histogram1 = '..\..\PolarNS\histograms\histogram_statistics_dolp_hists_all.mat';
-path_histogram2 = '..\..\PolarNS\histograms\histogram_statistics_aolp_hists_all.mat';
-path_output = '..\..\PolarNS\histograms\histogram_statistics_merged.mat';
+path_histogram1 = '../../PolarNS/histograms/histogram_statistics_dolp_hists_all.mat';
+path_histogram2 = '../../PolarNS/histograms/histogram_statistics_aolp_hists_all.mat';
+path_output = '../../PolarNS/histograms/histogram_statistics_merged.mat';
 
 load(path_histogram1);
 add = load(path_histogram2);

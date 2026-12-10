@@ -1,4 +1,4 @@
-path_histogram = '..\..\PolarNS\histograms\object';
+path_histogram = '../../PolarNS/histograms/object';
 
 angles = -1:0.01:1;
 angles = angles.*pi;
